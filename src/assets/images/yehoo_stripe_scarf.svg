@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F2EB"/>
+  <defs>
+    <filter id="shs" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2B1818" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <g filter="url(#shs)">
+    <!-- Back Draped Tail -->
+    <g transform="rotate(-12 310 300)">
+      <rect x="295" y="135" width="126" height="330" rx="8" fill="#5A2827"/>
+      <rect x="295" y="185" width="126" height="32" fill="#E8DFCF"/>
+      <rect x="295" y="255" width="126" height="22" fill="#8B5A4E"/>
+      <rect x="295" y="320" width="126" height="36" fill="#E8DFCF"/>
+      <rect x="295" y="395" width="126" height="20" fill="#3E5448"/>
+      <!-- Fringes -->
+      <path d="M304 465 L304 504 M318 465 L318 506 M332 465 L332 503 M346 465 L346 507 M360 465 L360 504 M374 465 L374 506 M388 465 L388 504 M402 465 L402 505 M414 465 L414 502" stroke="#5A2827" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <!-- Front Folded Tail -->
+    <g transform="rotate(8 260 280)">
+      <rect x="172" y="128" width="136" height="340" rx="8" fill="#6A3231"/>
+      <rect x="172" y="162" width="136" height="38" fill="#F0ECE1"/>
+      <rect x="172" y="232" width="136" height="26" fill="#465C50"/>
+      <rect x="172" y="294" width="136" height="44" fill="#F0ECE1"/>
+      <rect x="172" y="376" width="136" height="26" fill="#9E6B5E"/>
+      <rect x="172" y="424" width="136" height="18" fill="#F0ECE1"/>
+      <!-- Woven Brushed Texture Lines -->
+      <path d="M172 150 H308 M172 214 H308 M172 276 H308 M172 356 H308" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+      <!-- Fringes -->
+      <path d="M180 468 L180 510 M195 468 L195 512 M210 468 L210 508 M225 468 L225 513 M240 468 L240 509 M255 468 L255 512 M270 468 L270 508 M285 468 L285 511 M300 468 L300 508" stroke="#6A3231" stroke-width="5.5" stroke-linecap="round"/>
+      <!-- Mini Label Patch -->
+      <rect x="190" y="304" width="54" height="24" rx="4" fill="#2B1818"/>
+      <text x="217" y="320" text-anchor="middle" fill="#F0ECE1" font-family="Georgia, serif" font-size="11" letter-spacing="1">yehoo</text>
+    </g>
+    <!-- Soft Fold Collar -->
+    <path d="M182 146 C228 96 362 96 408 152 C376 184 228 188 182 146 Z" fill="#773A38"/>
+    <path d="M196 144 C236 106 352 106 394 148" stroke="#F0ECE1" stroke-width="16" stroke-linecap="round" fill="none" opacity="0.2"/>
+  </g>
+</svg>

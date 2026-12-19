@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F2EB"/>
+  <defs>
+    <pattern id="plaid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#463733"/>
+      <rect x="0" y="16" width="48" height="14" fill="#6A3231" opacity="0.72"/>
+      <rect x="16" y="0" width="14" height="48" fill="#6A3231" opacity="0.72"/>
+      <rect x="0" y="21" width="48" height="3" fill="#E8DFCF" opacity="0.55"/>
+      <rect x="21" y="0" width="3" height="48" fill="#E8DFCF" opacity="0.55"/>
+      <rect x="0" y="42" width="48" height="2" fill="#9E6B5E" opacity="0.45"/>
+      <rect x="42" y="0" width="2" height="48" fill="#9E6B5E" opacity="0.45"/>
+    </pattern>
+    <filter id="sho" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2B1818" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <g filter="url(#sho)">
+    <!-- Overshirt Silhouette -->
+    <path d="M225 112 L134 148 L72 396 L142 414 L182 254 L182 478 L418 478 L418 254 L458 414 L528 396 L466 148 L375 112 C345 140 255 140 225 112 Z" fill="url(#plaid)"/>
+    <!-- Cuffs -->
+    <path d="M76 382 L146 400 L142 422 L72 404 Z" fill="#3B2D29"/>
+    <path d="M524 382 L454 400 L458 422 L528 404 Z" fill="#3B2D29"/>
+    <!-- Center Placket -->
+    <rect x="288" y="138" width="24" height="340" fill="#3A2926" opacity="0.9"/>
+    <!-- Collar -->
+    <path d="M225 112 L254 92 L298 148 L228 164 Z" fill="#5E2D2C" stroke="#2D1E1B" stroke-width="1.5"/>
+    <path d="M375 112 L346 92 L302 148 L372 164 Z" fill="#5E2D2C" stroke="#2D1E1B" stroke-width="1.5"/>
+    <!-- Chest Flap Pockets -->
+    <rect x="200" y="232" width="70" height="72" rx="6" fill="url(#plaid)" stroke="#2A1C1A" stroke-width="1.5"/>
+    <rect x="200" y="232" width="70" height="24" rx="4" fill="#3A2926" opacity="0.88"/>
+    <rect x="330" y="232" width="70" height="72" rx="6" fill="url(#plaid)" stroke="#2A1C1A" stroke-width="1.5"/>
+    <rect x="330" y="232" width="70" height="24" rx="4" fill="#3A2926" opacity="0.88"/>
+    <!-- Buttons -->
+    <circle cx="300" cy="186" r="5" fill="#F0ECE1"/>
+    <circle cx="300" cy="242" r="5" fill="#F0ECE1"/>
+    <circle cx="300" cy="298" r="5" fill="#F0ECE1"/>
+    <circle cx="300" cy="354" r="5" fill="#F0ECE1"/>
+    <circle cx="300" cy="410" r="5" fill="#F0ECE1"/>
+    <circle cx="235" cy="244" r="3.5" fill="#F0ECE1"/>
+    <circle cx="365" cy="244" r="3.5" fill="#F0ECE1"/>
+  </g>
+</svg>

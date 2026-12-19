@@ -1,0 +1,8 @@
+{
+  "name": "یهو",
+  "description": "پیش‌نمایش فروشگاه اینترنتی یهو— فروش آنلاین انواع پوشاک خاص و تک‌نسخه، با تمرکز بر لباس‌های متفاوت",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F2EB"/>
+  <defs>
+    <filter id="shb" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2B1818" flood-opacity="0.16"/>
+    </filter>
+    <linearGradient id="wine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7B3C3A"/>
+      <stop offset="60%" stop-color="#6A3231"/>
+      <stop offset="100%" stop-color="#4B2120"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#shb)">
+    <!-- Dome -->
+    <path d="M148 340 C148 210 212 138 300 138 C388 138 452 210 452 340 Z" fill="url(#wine)"/>
+    <!-- Vertical Ribbed Knit Lines on Dome -->
+    <path d="M180 335 C180 232 226 164 268 148 M212 335 C212 232 246 162 280 144 M244 335 C244 232 268 158 290 140 M276 335 C276 230 288 156 296 140 M308 335 C308 230 302 156 300 140 M340 335 C340 232 324 158 308 140 M372 335 C372 232 348 162 318 144 M404 335 C404 232 370 164 330 148 M430 335 C430 245 390 176 346 154" stroke="#421C1B" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M196 335 C196 236 236 166 274 146 M228 335 C228 236 258 162 285 142 M260 335 C260 236 278 158 293 140 M292 335 C292 236 295 158 298 140 M324 335 C324 236 314 158 304 140 M356 335 C356 236 336 162 313 142 M388 335 C388 236 360 166 324 146" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <!-- Folded Cuff -->
+    <rect x="134" y="330" width="332" height="106" rx="34" fill="#632D2C"/>
+    <rect x="134" y="330" width="332" height="106" rx="34" stroke="#441D1C" stroke-opacity="0.35" stroke-width="2"/>
+    <!-- Cuff Ribs -->
+    <path d="M162 336 V430 M184 332 V434 M206 332 V434 M228 332 V434 M250 332 V434 M272 332 V434 M294 332 V434 M316 332 V434 M338 332 V434 M360 332 V434 M382 332 V434 M404 332 V434 M426 334 V432 M446 340 V426" stroke="#3E1A1A" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round"/>
+    <!-- Minimal Woven Cream Label -->
+    <rect x="336" y="362" width="66" height="36" rx="6" fill="#F0ECE1"/>
+    <text x="369" y="384" text-anchor="middle" fill="#6A3231" font-family="Georgia, serif" font-size="14" letter-spacing="0.8">yehoo</text>
+  </g>
+</svg>
